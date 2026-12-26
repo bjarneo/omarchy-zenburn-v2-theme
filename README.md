@@ -2,9 +2,7 @@
 
 This dark theme pairs the Zenburn palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Woodsmoke, Reedbed, Stone Path, Bindery](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Woodsmoke, Reedbed, Stone Path, Bindery](screenshots/gallery.webp)
 
 ## Install
 
